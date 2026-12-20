@@ -1,0 +1,756 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond Life | Become More</title>
+<style>
+:root {
+  --navy:#101d35;
+  --gold:#d5ad60;
+  --ivory:#f8f6f0;
+  --white:#fff;
+  --muted:#667085;
+}
+* {margin:0;padding:0;box-sizing:border-box}
+body {
+  font-family:Arial, sans-serif;
+  background:var(--ivory);
+  color:var(--navy);
+  line-height:1.6;
+}
+header {
+  background:var(--navy);
+  color:white;
+  padding:20px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:18px;
+}
+.logo {font-size:27px;font-weight:800;letter-spacing:1px}
+.logo span {color:var(--gold)}
+nav {display:flex;gap:23px;flex-wrap:wrap}
+nav a {
+  color:white;text-decoration:none;font-size:13px;
+  transition:.3s;
+}
+nav a:hover {color:var(--gold)}
+.hero {
+  min-height:570px;
+  padding:90px 8%;
+  display:flex;
+  align-items:center;
+  color:white;
+  background:linear-gradient(90deg,rgba(10,22,42,.96),rgba(10,22,42,.55)),
+  url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1800') center/cover;
+}
+.hero-content {max-width:720px}
+.eyebrow {
+  color:var(--gold);font-size:12px;
+  letter-spacing:4px;font-weight:bold;
+}
+.hero h1 {
+  font-family:Georgia,serif;
+  font-size:clamp(43px,7vw,76px);
+  line-height:1.12;margin:22px 0;
+}
+.hero h1 span {color:var(--gold)}
+.hero p {font-size:17px;color:#e0e5ed;max-width:550px}
+.btn {
+  display:inline-block;background:var(--gold);
+  color:var(--navy);padding:14px 25px;
+  text-decoration:none;font-weight:bold;
+  margin-top:30px;border-radius:3px;
+}
+.section {padding:75px 8%}
+.section-heading {margin-bottom:35px}
+.section-heading small {color:#a77d35;letter-spacing:3px;font-weight:bold}
+.section-heading h2 {
+  font-family:Georgia,serif;font-size:37px;margin-top:8px;
+}
+.quote {
+  background:var(--navy);color:white;
+  padding:65px 9%;text-align:center;
+}
+.quote h2 {
+  font-family:Georgia,serif;font-size:clamp(24px,4vw,39px);
+  font-weight:normal;line-height:1.5;
+}
+.quote p {color:var(--gold);margin-top:22px}
+.grid {
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:23px;
+}
+.card {
+  background:white;border-radius:7px;overflow:hidden;
+  box-shadow:0 8px 25px rgba(16,29,53,.07);
+  transition:.3s;
+}
+.card:hover {transform:translateY(-7px)}
+.card img {width:100%;height:210px;object-fit:cover}
+.card-content {padding:23px}
+.card-content small {color:#a77d35;font-weight:bold}
+.card-content h3 {
+  font-family:Georgia,serif;font-size:23px;margin:10px 0;
+}
+.card-content p {font-size:14px;color:var(--muted)}
+.card-content a {
+  display:inline-block;margin-top:18px;color:#a77d35;
+  text-decoration:none;font-weight:bold;font-size:13px;
+}
+.founder {
+  background:#ebe7dd;display:grid;
+  grid-template-columns:1fr 1fr;gap:40px;align-items:center;
+}
+.founder-image {
+  min-height:350px;
+  background:url('https://images.unsplash.com/photo-1517841905240-472988babdf9?w=900') center/cover;
+  border-radius:6px;
+}
+footer {
+  background:var(--navy);color:white;
+  text-align:center;padding:45px 8%;
+}
+footer span {color:var(--gold)}
+@media(max-width:800px) {
+  .grid {grid-template-columns:repeat(2,1fr)}
+  .founder {grid-template-columns:1fr}
+}
+@media(max-width:550px) {
+  header {justify-content:center}
+  nav {justify-content:center;gap:13px}
+  .grid {grid-template-columns:1fr}
+  .hero {min-height:500px;padding:65px 7%}
+  .section {padding:55px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BEYOND<span>LIFE.</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#growth">Growth</a>
+    <a href="#relationships">Relationships</a>
+    <a href="#library">Articles</a>
+    <a href="#lessons">Life Lessons</a>
+    <a href="#motivation">Motivation</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">YOUR JOURNEY. YOUR PURPOSE. YOUR FUTURE.</div>
+    <h1>There Is More<br>To Life Than <span>Today.</span></h1>
+    <p>
+      Discover your potential, strengthen your mindset,
+      build meaningful relationships and become the person
+      you were always capable of becoming.
+    </p>
+    <a href="#growth" class="btn">EXPLORE YOUR JOURNEY →</a>
+  </div>
+</section>
+
+<section class="quote" id="motivation">
+  <div class="eyebrow">A THOUGHT FROM THE FOUNDER</div>
+  <h2>
+    "Your circumstances may influence your journey,
+    but they should never have the final authority
+    over your destination. Keep growing, keep believing
+    and keep moving forward."
+  </h2>
+  <p>— DOMINIC AYUB (PROFESSOR)</p>
+</section>
+
+<section class="section" id="daily-inspiration" style="background:#ebe7dd">
+  <div class="section-heading">
+    <small>A MOMENT OF INSPIRATION</small>
+    <h2>Today's Inspiration.</h2>
+    <p>A new thought to encourage you every day.</p>
+  </div>
+
+  <div style="background:#101d35;color:white;padding:40px;border-radius:8px;max-width:850px">
+    <div style="color:#d5ad60;letter-spacing:3px;font-size:12px">
+      YOUR DAILY REMINDER
+    </div>
+    <h2 id="daily-quote" style="font-family:Georgia,serif;font-size:29px;margin:20px 0">
+      Your journey is still unfolding. Never stop believing in the possibilities ahead.
+    </h2>
+    <p id="quote-author" style="color:#d5ad60">Beyond Life</p>
+    <button onclick="nextQuote()" style="margin-top:25px;padding:12px 22px;background:#d5ad60;border:0;cursor:pointer;font-weight:bold">
+      NEXT INSPIRATION →
+    </button>
+  </div>
+</section>
+
+<section class="section" id="growth">
+  <div class="section-heading">
+    <small>DISCOVER YOUR POTENTIAL</small>
+    <h2>Become More Than You Were Yesterday.</h2>
+    <p>Every great transformation begins with a decision to grow.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=700">
+      <div class="card-content">
+        <small>PERSONAL GROWTH</small>
+        <h3>Discover Yourself</h3>
+        <p>Understand your strengths, embrace your uniqueness and unlock your potential.</p>
+        <a href="#about">EXPLORE MORE →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700">
+      <div class="card-content">
+        <small>MINDSET</small>
+        <h3>Think Beyond Limits</h3>
+        <p>Develop a mindset that helps you face challenges and keep moving forward.</p>
+        <a href="#about">EXPLORE MORE →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700">
+      <div class="card-content">
+        <small>INSPIRATION</small>
+        <h3>Find Your Purpose</h3>
+        <p>Discover meaning in your experiences and create a future worth pursuing.</p>
+        <a href="#about">EXPLORE MORE →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- BEYOND LIFE ARTICLE LIBRARY -->
+<section class="section" id="library">
+
+  <div class="section-heading">
+    <small>KNOWLEDGE • STORIES • INSPIRATION</small>
+    <h2>Explore Our Article Library.</h2>
+    <p>Ideas and insights to help you understand life and become better.</p>
+  </div>
+
+  <div style="margin-bottom:30px">
+    <input
+      type="text"
+      id="article-search"
+      placeholder="Search for articles..."
+      oninput="filterLibrary()"
+      style="width:100%;padding:17px;border:1px solid #ddd;border-radius:5px;font-size:15px"
+    >
+  </div>
+
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px">
+    <button class="filter-btn" onclick="filterCategory('all',this)">All Articles</button>
+    <button class="filter-btn" onclick="filterCategory('growth',this)">Personal Growth</button>
+    <button class="filter-btn" onclick="filterCategory('love',this)">Relationships</button>
+    <button class="filter-btn" onclick="filterCategory('mindset',this)">Mindset</button>
+    <button class="filter-btn" onclick="filterCategory('lifestyle',this)">Lifestyle</button>
+  </div>
+
+  <div class="grid" id="library-grid">
+
+    <article class="card library-card" data-category="love">
+      <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=700">
+      <div class="card-content">
+        <small>LOVE & RELATIONSHIPS</small>
+        <h3>When Love Went Silent</h3>
+        <p>A journey through affection, misunderstandings and emotional healing.</p>
+        <a href="#" onclick="openArticle('love');return false;">READ ARTICLE →</a>
+      </div>
+    </article>
+
+    <article class="card library-card" data-category="growth">
+      <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=700">
+      <div class="card-content">
+        <small>PERSONAL GROWTH</small>
+        <h3>Learning to Choose Yourself</h3>
+        <p>Discover the importance of self-worth and healthy boundaries.</p>
+        <a href="#" onclick="openArticle('self');return false;">READ ARTICLE →</a>
+      </div>
+    </article>
+
+    <article class="card library-card" data-category="love">
+      <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=700">
+      <div class="card-content">
+        <small>EMOTIONAL HEALING</small>
+        <h3>Life After Heartbreak</h3>
+        <p>Discovering hope and rebuilding confidence after difficult experiences.</p>
+        <a href="#" onclick="openArticle('heartbreak');return false;">READ ARTICLE →</a>
+      </div>
+    </article>
+
+    <article class="card library-card" data-category="mindset">
+      <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700">
+      <div class="card-content">
+        <small>MINDSET</small>
+        <h3>Think Beyond Your Limits</h3>
+        <p>Learn how your thoughts influence your decisions and personal growth.</p>
+        <a href="#" onclick="openArticle('mindset');return false;">READ ARTICLE →</a>
+      </div>
+    </article>
+
+    <article class="card library-card" data-category="lifestyle">
+      <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=700">
+      <div class="card-content">
+        <small>LIFESTYLE</small>
+        <h3>The Power of Daily Habits</h3>
+        <p>Small daily actions can create meaningful long-term changes.</p>
+        <a href="#" onclick="openArticle('habits');return false;">READ ARTICLE →</a>
+      </div>
+    </article>
+
+<!-- PERSONAL GROWTH ARTICLES -->
+
+<article class="card library-card" data-category="growth">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700">
+<div class="card-content">
+<small>PERSONAL GROWTH</small>
+<h3>The Journey of Self-Discovery</h3>
+<p>Understanding who you are, what you value and where you want to go.</p>
+<a href="#" onclick="openArticle('discovery');return false;">READ ARTICLE →</a>
+</div>
+</article>
+
+<article class="card library-card" data-category="growth">
+<img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=700">
+<div class="card-content">
+<small>PERSONAL GROWTH</small>
+<h3>Building a Better Version of Yourself</h3>
+<p>Practical ways to develop your character, habits and abilities.</p>
+<a href="#" onclick="openArticle('better');return false;">READ ARTICLE →</a>
+</div>
+</article>
+
+<article class="card library-card" data-category="growth">
+<img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=700">
+<div class="card-content">
+<small>PERSONAL GROWTH</small>
+<h3>The Courage to Start Again</h3>
+<p>Why new beginnings can become opportunities for transformation.</p>
+<a href="#" onclick="openArticle('restart');return false;">READ ARTICLE →</a>
+</div>
+</article>
+
+<article class="card library-card" data-category="growth">
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=700">
+<div class="card-content">
+<small>PERSONAL GROWTH</small>
+<h3>Small Steps, Remarkable Progress</h3>
+<p>Discover how consistent small actions can transform your future.</p>
+<a href="#" onclick="openArticle('progress');return false;">READ ARTICLE →</a>
+</div>
+</article>
+
+<article class="card library-card" data-category="growth">
+<img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700">
+<div class="card-content">
+<small>PERSONAL GROWTH</small>
+<h3>Learning to Believe in Yourself</h3>
+<p>Developing confidence and trusting your ability to grow.</p>
+<a href="#" onclick="openArticle('believe');return false;">READ ARTICLE →</a>
+</div>
+</article>
+
+  </div>
+
+  <p id="no-results" style="display:none;text-align:center;padding:30px;color:#667085">
+    No articles found. Try another search.
+  </p>
+
+</section>
+
+<section class="section" id="relationships">
+  <div class="section-heading">
+    <small>THE HUMAN EXPERIENCE</small>
+    <h2>Love, Relationships & Healing.</h2>
+    <p>Because some of life's greatest lessons come through the people we meet.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=700">
+      <div class="card-content">
+        <small>LOVE & RELATIONSHIPS</small>
+        <h3>When Love Went Silent</h3>
+        <p>A story of affection, misunderstandings, difficult lessons and the courage to heal.</p>
+       <a href="#" onclick="openArticle('love'); return false;">READ THE STORY →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=700">
+      <div class="card-content">
+        <small>SELF-WORTH</small>
+        <h3>Learning to Choose Yourself</h3>
+        <p>Understanding why your happiness and identity should never disappear in a relationship.</p>
+      <a href="#" onclick="openArticle('self'); return false;">READ MORE →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=700">
+      <div class="card-content">
+        <small>EMOTIONAL HEALING</small>
+        <h3>Life After Heartbreak</h3>
+        <p>Finding hope, rebuilding confidence and discovering that life can begin again.</p>
+       <a href="#" onclick="openArticle('heartbreak'); return false;">READ MORE →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section founder" id="about">
+  <div class="founder-image"></div>
+  <div>
+    <div class="eyebrow">THE PHILOSOPHY BEHIND BEYOND LIFE</div>
+    <h2 style="font-family:Georgia,serif;font-size:39px;margin:18px 0">
+      A platform built on the belief that we can always grow.
+    </h2>
+    <p>
+      Beyond Life is a space for people who believe that their
+      present circumstances do not define their entire future.
+      Through stories, knowledge, inspiration and practical
+      guidance, we encourage people to discover their potential
+      and live with purpose.
+    </p>
+    <p style="margin-top:15px;font-weight:bold">
+      Dominic Ayub (Professor)<br>
+      <span style="color:#a77d35">Founder, Beyond Life</span>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="logo">BEYOND<span>LIFE.</span></div>
+  <p style="margin:15px 0">Grow. Discover. Transform.</p>
+  <p style="font-size:12px;color:#b9c2d0">
+    © 2026 Beyond Life. All rights reserved.
+  </p>
+</footer>
+
+<!-- ARTICLE READER -->
+<section id="article-reader" style="
+display:none;
+position:fixed;
+inset:0;
+z-index:999;
+background:#f8f6f0;
+overflow-y:auto;
+">
+
+<div style="
+background:#101d35;
+color:white;
+padding:20px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+">
+<strong style="font-size:21px">BEYOND<span style="color:#d5ad60">LIFE.</span></strong>
+<button onclick="closeArticle()" style="
+background:#d5ad60;border:0;padding:11px 20px;
+cursor:pointer;font-weight:bold;border-radius:3px">
+✕ CLOSE
+</button>
+</div>
+
+<article style="max-width:850px;margin:55px auto;padding:0 25px 70px">
+
+<p id="article-category" style="
+color:#a77d35;font-size:12px;
+letter-spacing:3px;font-weight:bold">
+LOVE & RELATIONSHIPS
+</p>
+
+<h1 id="article-title" style="
+font-family:Georgia,serif;
+font-size:clamp(35px,6vw,55px);
+line-height:1.2;margin:15px 0">
+When Love Went Silent
+</h1>
+
+<p id="article-description" style="color:#667085;font-size:17px"></p>
+
+<hr style="margin:30px 0;border:0;border-top:1px solid #ddd">
+
+<div id="article-content" style="
+font-family:Georgia,serif;
+font-size:18px;line-height:1.95;color:#28364a">
+</div>
+
+<div style="
+background:#101d35;color:white;
+padding:30px;margin-top:45px;border-radius:5px">
+<h3 style="color:#d5ad60;margin-bottom:10px">
+A THOUGHT TO REMEMBER
+</h3>
+<p style="font-family:Georgia,serif;font-size:21px">
+Sometimes, the end of a chapter is the beginning of understanding yourself.
+</p>
+</div>
+
+<p style="margin-top:35px;font-weight:bold">
+Beyond Life — Grow. Discover. Transform.
+</p>
+</article>
+</section>
+
+<script>
+const articles = {
+love: {
+category:"LOVE & RELATIONSHIPS",
+title:"When Love Went Silent",
+description:"A story of affection, misunderstandings, difficult lessons and the courage to heal.",
+content:`
+<h2>The Beginning of Something Beautiful</h2>
+<p>Sometimes, the most unexpected encounters become some of the most memorable chapters of our lives. Two people meet, exchange a few words and gradually become part of each other's everyday experiences.</p>
+
+<p>What begins as an ordinary friendship can slowly develop into something deeper. Conversations become meaningful, small gestures become memorable and the presence of another person starts to matter.</p>
+
+<p>But love is not simply about the happiness of discovering someone. It is also about learning how to understand another human being.</p>
+
+<h2>When Expectations Begin to Grow</h2>
+<p>As feelings deepen, expectations often follow. One person may begin imagining a future while the other is still trying to understand what the relationship means.</p>
+
+<p>This is where communication becomes important. People do not always express affection in the same way. Without understanding, even genuine feelings can become sources of disappointment.</p>
+
+<h2>When Misunderstandings Take Over</h2>
+<p>No relationship is perfect. Mistakes happen. Words can hurt. Jealousy, assumptions and unresolved disagreements can gradually create emotional distance.</p>
+
+<p>Sometimes, both people contribute to the problems without fully understanding how their actions affect the other person.</p>
+
+<p>It is important to acknowledge mistakes honestly. Loving someone does not make us incapable of hurting them, and being hurt does not automatically make us perfect.</p>
+
+<h2>When Love Becomes Silent</h2>
+<p>There comes a moment when conversations become fewer, affection feels distant and the relationship no longer resembles what it once was.</p>
+
+<p>The silence can be difficult because it leaves someone reflecting on what happened, what could have been done differently and whether things might ever change.</p>
+
+<h2>The Lessons Hidden in Heartbreak</h2>
+<p>One of the greatest lessons is that love requires more than emotions. It requires honesty, respect, patience, responsibility and consistent effort from both people.</p>
+
+<p>We must also learn to recognise our mistakes without destroying our self-worth. Taking responsibility is a sign of maturity, not weakness.</p>
+
+<h2>Learning to Begin Again</h2>
+<p>Healing does not mean pretending that nothing happened. It means accepting the experience, learning from it and allowing yourself to grow beyond the pain.</p>
+
+<p>Not every meaningful relationship becomes permanent. Nevertheless, every experience can teach us something about communication, boundaries, forgiveness and the kind of love we hope to build.</p>
+
+<p><strong>Perhaps the greatest lesson is this: never allow the silence of one chapter to convince you that your entire story has ended.</strong></p>
+`
+},
+self: {
+category:"PERSONAL GROWTH",
+title:"Learning to Choose Yourself",
+description:"Discovering self-worth, personal boundaries and the importance of respecting yourself.",
+content:`
+<h2>You Matter Too</h2>
+<p>Being there for other people is beautiful, but your own needs and happiness deserve attention too.</p>
+<h2>Understand Your Worth</h2>
+<p>Your value is not determined by another person's attention, approval or ability to recognise your contribution.</p>
+<h2>Set Healthy Boundaries</h2>
+<p>Learn to say no when necessary, communicate honestly and protect the values that matter to you.</p>
+<h2>Keep Growing</h2>
+<p>Choosing yourself is not selfishness. It is recognising that you also deserve care, respect and opportunities to become better.</p>
+`
+},
+heartbreak: {
+category:"EMOTIONAL HEALING",
+title:"Life After Heartbreak",
+description:"Finding hope, rebuilding confidence and discovering that life can begin again.",
+content:`
+<h2>Allow Yourself to Feel</h2>
+<p>Heartbreak can bring sadness, confusion and disappointment. Give yourself room to process those emotions.</p>
+<h2>Do Not Lose Your Identity</h2>
+<p>A relationship may have been an important part of your life, but it was never the entirety of who you are.</p>
+<h2>Rebuild Your Everyday Life</h2>
+<p>Reconnect with meaningful activities, friendships, personal goals and the things that give your life purpose.</p>
+<h2>Believe in New Beginnings</h2>
+<p>Healing takes time. Your future can still hold meaningful connections, happiness and opportunities.</p>
+`
+},
+
+discovery: {
+category:"PERSONAL GROWTH",
+title:"The Journey of Self-Discovery",
+description:"Understanding yourself is the foundation of meaningful growth.",
+content:`
+<h2>Getting to Know Yourself</h2>
+<p>Self-discovery is a lifelong journey of understanding your values, interests, strengths and weaknesses. It begins when you become curious about the person you are and the person you want to become.</p>
+<h2>Understand Your Values</h2>
+<p>Your values influence your decisions and relationships. Identify what matters most to you and allow those principles to guide your actions.</p>
+<h2>Accept Your Uniqueness</h2>
+<p>You do not need to copy someone else's journey. Your experiences, abilities and ambitions contribute to your individual identity.</p>
+<h2>Keep Exploring</h2>
+<p>Try new experiences, learn new skills and reflect on your progress. Every experience can reveal something valuable about you.</p>
+<h2>Your Journey Continues</h2>
+<p>Self-discovery is not about becoming perfect. It is about becoming more aware, intentional and comfortable with who you are.</p>`
+},
+
+better: {
+category:"PERSONAL GROWTH",
+title:"Building a Better Version of Yourself",
+description:"Personal transformation begins with intentional daily decisions.",
+content:`
+<h2>Growth Begins with a Decision</h2>
+<p>Becoming a better version of yourself requires more than wishing for change. It requires a willingness to take responsibility for your development.</p>
+<h2>Develop Good Habits</h2>
+<p>Read regularly, manage your time, take care of your responsibilities and surround yourself with positive influences.</p>
+<h2>Learn from Mistakes</h2>
+<p>Mistakes are opportunities to reflect and improve. Acknowledge them without allowing them to define your identity.</p>
+<h2>Invest in Knowledge</h2>
+<p>Develop useful skills and remain open to learning from different people and experiences.</p>
+<h2>Be Patient</h2>
+<p>Personal transformation takes consistency. Celebrate progress while continuing to work towards your goals.</p>`
+},
+
+restart: {
+category:"PERSONAL GROWTH",
+title:"The Courage to Start Again",
+description:"A new beginning can be the doorway to a better chapter.",
+content:`
+<h2>When Life Takes an Unexpected Turn</h2>
+<p>Sometimes plans change, opportunities disappear and circumstances become difficult. These moments can make starting again feel intimidating.</p>
+<h2>Accept Where You Are</h2>
+<p>Acknowledge your current situation honestly. Acceptance helps you identify what needs to change.</p>
+<h2>Do Not Let the Past Define You</h2>
+<p>Your previous mistakes and disappointments are part of your experience, not a complete description of your future.</p>
+<h2>Take the First Step</h2>
+<p>Choose one meaningful action. You do not need to solve every problem today.</p>
+<h2>Give Yourself Another Chance</h2>
+<p>Starting again is not necessarily going backwards. Sometimes it is the most courageous step towards growth.</p>`
+},
+
+progress: {
+category:"PERSONAL GROWTH",
+title:"Small Steps, Remarkable Progress",
+description:"Consistency can turn ordinary actions into extraordinary results.",
+content:`
+<h2>The Power of Small Actions</h2>
+<p>Many meaningful achievements begin with small, repeated actions. Progress does not always announce itself dramatically.</p>
+<h2>Focus on Consistency</h2>
+<p>Reading a few pages, practising a skill or completing one important task each day can create lasting improvement.</p>
+<h2>Measure Your Progress</h2>
+<p>Reflect on what you have accomplished rather than constantly comparing yourself with other people.</p>
+<h2>Keep Going</h2>
+<p>Some days will be productive and others will be challenging. What matters is developing the discipline to continue.</p>
+<h2>Remember</h2>
+<p>Do not underestimate what consistent effort can achieve over time.</p>`
+},
+
+believe: {
+category:"PERSONAL GROWTH",
+title:"Learning to Believe in Yourself",
+description:"Confidence develops when you recognise your abilities and take action.",
+content:`
+<h2>Recognise Your Potential</h2>
+<p>Everyone has opportunities to develop. Your current abilities do not determine the limits of what you can learn.</p>
+<h2>Challenge Self-Doubt</h2>
+<p>Negative thoughts can discourage you from attempting worthwhile things. Learn to question those thoughts and replace them with realistic encouragement.</p>
+<h2>Take Action</h2>
+<p>Confidence often grows through experience. Start with manageable challenges and gradually expand your abilities.</p>
+<h2>Celebrate Your Achievements</h2>
+<p>Recognise your efforts and improvements, including the small victories that others may never notice.</p>
+<h2>Trust Your Journey</h2>
+<p>Believe in your capacity to learn, adapt and improve. You are allowed to grow at your own pace.</p>`
+}
+
+};
+
+const dailyQuotes = [
+  {
+    text:"Your circumstances may influence your journey, but they should never have the final authority over your destination.",
+    author:"Dominic Ayub (Professor)"
+  },
+  {
+    text:"Great things are done by a series of small things brought together.",
+    author:"Vincent van Gogh"
+  },
+  {
+    text:"Believe you can and you're halfway there.",
+    author:"Theodore Roosevelt"
+  },
+  {
+    text:"It always seems impossible until it's done.",
+    author:"Nelson Mandela"
+  },
+  {
+    text:"The future depends on what you do today.",
+    author:"Mahatma Gandhi"
+  }
+];
+
+function nextQuote() {
+  const quote = dailyQuotes[Math.floor(Math.random() * dailyQuotes.length)];
+  document.getElementById("daily-quote").textContent = quote.text;
+  document.getElementById("quote-author").textContent = quote.author;
+}
+
+function filterCategory(category, button) {
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.style.background = '#ffffff';
+    btn.style.color = '#101d35';
+  });
+
+  button.style.background = '#101d35';
+  button.style.color = '#ffffff';
+
+  document.getElementById('article-search').value = '';
+
+  document.querySelectorAll('.library-card').forEach(card => {
+    card.style.display =
+      category === 'all' || card.dataset.category === category
+      ? ''
+      : 'none';
+  });
+
+  document.getElementById('no-results').style.display = 'none';
+}
+
+function filterLibrary() {
+  const search = document.getElementById('article-search').value.toLowerCase();
+
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.style.background = '#ffffff';
+    btn.style.color = '#101d35';
+  });
+
+  let visible = 0;
+
+  document.querySelectorAll('.library-card').forEach(card => {
+    const matches = card.innerText.toLowerCase().includes(search);
+    card.style.display = matches ? '' : 'none';
+    if (matches) visible++;
+  });
+
+  document.getElementById('no-results').style.display =
+    visible === 0 ? 'block' : 'none';
+}
+
+function openArticle(key) {
+const article = articles[key];
+if (!article) return;
+
+document.getElementById('article-category').textContent = article.category;
+document.getElementById('article-title').textContent = article.title;
+document.getElementById('article-description').textContent = article.description;
+document.getElementById('article-content').innerHTML = article.content;
+document.getElementById('article-reader').style.display = 'block';
+document.body.style.overflow = 'hidden';
+document.getElementById('article-reader').scrollTop = 0;
+}
+
+function closeArticle() {
+document.getElementById('article-reader').style.display = 'none';
+document.body.style.overflow = '';
+}
+</script>
+</body>
+</html>
+
+</body>
+</html>
